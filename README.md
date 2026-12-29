@@ -6,7 +6,7 @@ tables.
 
 The build describes the records. It estimates nothing and makes no claim about what causes what.
 
-An independent project, not affiliated with NYPD or the City of New York.
+An independent project by Andrew Joung.
 
 ## What the build makes
 

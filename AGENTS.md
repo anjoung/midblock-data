@@ -2,8 +2,8 @@
 
 Midblock maps New York City police records: shootings, murders, 911 dispatch rows about shots and ShotSpotter dispatch
 jobs, with public housing, street and ShotSpotter coverage layers. This repository holds the R build behind the maps.
-It downloads public sources and rebuilds the record files and summary tables. It is an independent project, not
-affiliated with NYPD or the City of New York.
+It downloads public sources and rebuilds the record files and summary tables. It is an independent
+project by Andrew Joung.
 
 ## Rules
 

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite them as below, with the release you used."
+type: software
+title: "Midblock: replication code and data"
+authors:
+  - family-names: Joung
+    given-names: Andrew
+repository-code: "https://github.com/anjoung/midblock-data"
+license: [MIT, CC-BY-4.0]
+# MIT covers the code, CC BY 4.0 the text and hand-built files; see LICENSES.md for the exceptions.
+# DOI placeholder. At the first release, Zenodo gives a DOI: replace the next line with
+#   doi: 10.5281/zenodo.NNNNNNN
+# and add version: and date-released:. (A made-up DOI would fail the file's own format check.)

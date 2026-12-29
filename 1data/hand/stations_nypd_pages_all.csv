@@ -1,0 +1,79 @@
+precinct,page_name,address,borough,zip,page_url,retrieved,note
+1,1st Precinct,16 Ericsson Place,Manhattan,10013,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/1st-precinct.page,2026-12-20,
+5,5th Precinct,19 Elizabeth Street,Manhattan,10013,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/5th-precinct.page,2026-12-20,
+6,6th Precinct,233 West 10th Street,Manhattan,10014,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/6th-precinct.page,2026-12-20,landing table has: 233 West 10 Street
+7,7th Precinct,19 1/2 Pitt Street,Manhattan,10002,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/7th-precinct.page,2026-12-20,
+9,9th Precinct,321 East 5 Street,Manhattan,10003,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/9th-precinct.page,2026-12-20,
+10,10th Precinct,230 West 20th Street,Manhattan,10011,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/10th-precinct.page,2026-12-20,
+13,13th Precinct,230 East 21st Street,Manhattan,10010-7460,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/13th-precinct.page,2026-12-20,
+14,Midtown South Precinct,357 West 35th Street,Manhattan,10001-1701,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/midtown-south-precinct.page,2026-12-20,number not shown on page
+17,17th Precinct,167 East 51st Street,Manhattan,10022,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/17th-precinct.page,2026-12-20,
+18,Midtown North Precinct,306 West 54th Street,Manhattan,10019-5102,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/midtown-north-precinct.page,2026-12-20,number not shown on page
+19,19th Precinct,153 East 67th Street,Manhattan,10065,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/19th-precinct.page,2026-12-20,
+20,20th Precinct,120 West 82nd Street,Manhattan,10024-5502,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/20th-precinct.page,2026-12-20,
+22,Central Park Precinct,86th and Transverse Rd,Manhattan,10024,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/central-park-precinct.page,2026-12-20,number not shown on page; landing table has: 86th St & Transverse Road
+23,23rd Precinct,164 East 102 Street,Manhattan,10029-5721,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/23rd-precinct.page,2026-12-20,landing table has: 164 East 102nd Street
+24,24th Precinct,151 West 100th Street,Manhattan,10025-5146,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/24th-precinct.page,2026-12-20,
+25,25th Precinct,120 East 119th Street,Manhattan,10035-3921,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/25th-precinct.page,2026-12-20,
+26,26th Precinct,520 West 126th Street,Manhattan,10027-2406,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/26th-precinct.page,2026-12-20,
+28,28th Precinct,2271-89 8th Ave.,Manhattan,10027-5319,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/28th-precinct.page,2026-12-20,landing table has: 2271-89 8th Avenue
+30,30th Precinct,451 West 151st Street,Manhattan,10031,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/30th-precinct.page,2026-12-20,
+32,32nd Precinct,250 West 135th Street,Manhattan,10030-2802,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/32nd-precinct.page,2026-12-20,
+33,33rd Precinct,2207 Amsterdam Ave.,Manhattan,10032-2512,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/33rd-precinct.page,2026-12-20,landing table has: 2207 Amsterdam Avenue
+34,34th Precinct,4295 Broadway,Manhattan,10033-3729,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/34th-precinct.page,2026-12-20,
+40,40th Precinct,"567 E 149th Street,",Bronx,10455,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/40th-precinct.page,2026-12-20,trailing comma is on the page
+41,41st Precinct,1035 Longwood Ave.,Bronx,10459-5204,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/41st-precinct.page,2026-12-20,landing table has: 1035 Longwood Avenue
+42,42nd Precinct,830 Washington Ave.,Bronx,10451-4604,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/42nd-precinct.page,2026-12-20,landing table has: 830 Washington Avenue
+43,43rd Precinct,900 Fteley Ave.,Bronx,10473-4006,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/43rd-precinct.page,2026-12-20,landing table has: 900 Fteley Avenue
+44,44th Precinct,2 East 169 Street,Bronx,10452-7800,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/44th-precinct.page,2026-12-20,landing table has: 2 East 169th Street
+45,45th Precinct,2877 Barkley Ave.,Bronx,10465-1949,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/45th-precinct.page,2026-12-20,landing table has: 2877 Barkley Avenue
+46,46th Precinct,2120 Ryer Ave.,Bronx,10457-2919,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/46th-precinct.page,2026-12-20,landing table has: 2120 Ryer Avenue
+47,47th Precinct,4111 Laconia Avenue,Bronx,10466-4901,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/47th-precinct.page,2026-12-20,
+48,48th Precinct,450 Cross Bronx Expressway,Bronx,10457-7401,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/48th-precinct.page,2026-12-20,
+49,49th Precinct,2121 Eastchester Road,Bronx,10461-2251,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/49th-precinct.page,2026-12-20,
+50,50th Precinct,3450 Kingsbridge Ave.,Bronx,10463-4004,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/50th-precinct.page,2026-12-20,landing table has: 3450 Kingsbridge Avenue
+52,52nd Precinct,3016 Webster Ave.,Bronx,10467,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/52nd-precinct.page,2026-12-20,landing table has: 3016 Webster Avenue
+60,60th Precinct,2951 West 8th Street,Brooklyn,11224-3615,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/60th-precinct.page,2026-12-20,
+61,61st Precinct,2575 Coney Island,Brooklyn,11223-5027,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/61st-precinct.page,2026-12-20,landing table has: 2575 Coney Island Avenue
+62,62nd Precinct,1925 Bath Avenue,Brooklyn,11214-4714,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/62nd-precinct.page,2026-12-20,
+63,63rd Precinct,1844 Brooklyn Avenue,Brooklyn,11210-4240,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/63rd-precinct.page,2026-12-20,
+66,66th Precinct,5822 16th Avenue,Brooklyn,11204-2111,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/66th-precinct.page,2026-12-20,
+67,67th Precinct,2820 Snyder Avenue,Brooklyn,11226,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/67th-precinct.page,2026-12-20,
+68,68th Precinct,333 65th Street,Brooklyn,11220-4927,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/68th-precinct.page,2026-12-20,
+69,69th Precinct,9720 Foster Avenue,Brooklyn,11236-2123,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/69th-precinct.page,2026-12-20,
+70,70th Precinct,154 Lawrence Avenue,Brooklyn,11230-1103,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/70th-precinct.page,2026-12-20,
+71,71st Precinct,421 Empire Boulevard,Brooklyn,11225-3217,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/71st-precinct.page,2026-12-20,
+72,72nd Precinct,830 4th Avenue,Brooklyn,11232-1702,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/72nd-precinct.page,2026-12-20,
+73,73rd Precinct,1470 East New York Avenue,Brooklyn,11212,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/73rd-precinct.page,2026-12-20,
+75,75th Precinct,1000 Sutter Avenue,Brooklyn,11208-3553,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/75th-precinct.page,2026-12-20,
+76,76th Precinct,191 Union Street,Brooklyn,11231-3003,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/76th-precinct.page,2026-12-20,
+77,77th Precinct,127 Utica Avenue,Brooklyn,11213-2338,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/77th-precinct.page,2026-12-20,
+78,78th Precinct,65 6th Avenue,Brooklyn,11217-2110,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/78th-precinct.page,2026-12-20,
+79,79th Precinct,263 Tompkins Avenue,Brooklyn,11216-1220,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/79th-precinct.page,2026-12-20,
+81,81st Precinct,30 Ralph Avenue,Brooklyn,11221-3607,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/81st-precinct.page,2026-12-20,
+83,83rd Precinct,480 Knickerbocker Avenue,Brooklyn,11237-5132,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/83rd-precinct.page,2026-12-20,
+84,84th Precinct,301 Gold Street,Brooklyn,11201-3003,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/84th-precinct.page,2026-12-20,
+88,88th Precinct,298 Classon Avenue,Brooklyn,11205-4301,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/88th-precinct.page,2026-12-20,
+90,90th Precinct,211 Union Avenue,Brooklyn,11211-7417,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/90th-precinct.page,2026-12-20,
+94,94th Precinct,100 Meserole Avenue,Brooklyn,11222-2636,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/94th-precinct.page,2026-12-20,
+100,100th Precinct,"92-24 Rockaway Beach Blvd.,",Queens,11693-1527,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/100th-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 92-24 Rockaway Beach Boulevard
+101,101st Precinct,"16-12 Mott Avenue,",Queens,11691-4202,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/101st-precinct.page,2026-12-20,trailing comma is on the page; page city line: Far Rockaway
+102,102nd Precinct,"87-34 118th Street,",Queens,11418-2527,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/102nd-precinct.page,2026-12-20,trailing comma is on the page; page city line: Richmond Hill
+103,103rd Precinct,"168-02 91st Ave,",Queens,11432-5229,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/103rd-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 168-02 P.O Edward Byrne Ave.; page city line: Jamaica
+104,104th Precinct,"64-2 Catalpa Ave.,",Queens,11385-5257,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/104th-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 64-2 Catalpa Avenue
+105,105th Precinct,"92-08 222nd Street,",Queens,11428-1474,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/105th-precinct.page,2026-12-20,trailing comma is on the page; page city line: Queens Village
+106,106th Precinct,"103-53 101st Street,",Queens,11417-1707,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/106th-precinct.page,2026-12-20,trailing comma is on the page; page city line: Ozone Park
+107,107th Precinct,"71-01 Parsons Blvd.,",Queens,11365-4113,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/107th-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 71-01 Parsons Boulevard; page city line: Flushing
+108,108th Precinct,"5-47 50th Ave.,",Queens,11101,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/108th-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 5-47 50th Avenue; page city line: Long Island City
+109,109th Precinct,"37-05 Union Street,",Queens,11354-4117,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/109th-precinct.page,2026-12-20,trailing comma is on the page; page city line: Flushing
+110,110th Precinct,"94-41 43rd Ave.,",Queens,11373-2853,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/110th-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 94-41 43rd Avenue; page city line: Elmhurst
+111,111th Precinct,"45-06 215th Street,",Queens,11361,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/111th-precinct.page,2026-12-20,trailing comma is on the page; page city line: Bayside
+112,112th Precinct,"68-40 Austin Street,",Queens,11375-4242,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/112th-precinct.page,2026-12-20,trailing comma is on the page; page city line: Forest Hills
+113,113th Precinct,"167-02 Baisley Blvd.,",Queens,11434-2511,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/113th-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 167-02 Baisley Boulevard; page city line: Jamaica
+114,114th Precinct,"34-16 Astoria Blvd.,",Queens,11103-4425,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/114th-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 34-16 Astoria Boulevard
+115,115th Precinct,"92-15 Northern Blvd.,",Queens,11372-1747,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/115th-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 92-15 Northern Boulevard; page city line: Jackson Hgts.
+116,116th Precinct,"244-04 North Conduit Avenue,",Queens,11422,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/116th-precinct.page,2026-12-20,trailing comma is on the page
+120,120th Precinct,"78 Richmond Terrace,",Staten Island,10301-1905,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/120th-precinct.page,2026-12-20,trailing comma is on the page; page city line: St. George
+121,121st Precinct,"970 Richmond Avenue,",Staten Island,10314-1503,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/121st-precinct.page,2026-12-20,trailing comma is on the page
+122,122nd Precinct,"2320 Hylan Blvd.,",Staten Island,10306-3207,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/122nd-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 2320 Hylan Boulevard; page city line: New Dorp
+123,123rd Precinct,"116 Main Street,",Staten Island,10307-1227,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/123rd-precinct.page,2026-12-20,trailing comma is on the page

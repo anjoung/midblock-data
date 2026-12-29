@@ -1,0 +1,10 @@
+# This repository commits code, docs and the hand-built files in 1data/hand/. No data and nothing built is
+# ever committed: the build (2scripts/00_run_all.R) fetches the sources and fills these folders.
+/1data/*
+!/1data/hand/
+/3edited/
+/3logs/
+/4analysis/
+.claude/
+.Rhistory
+.RData

@@ -1,0 +1,13 @@
+precinct,page_name,address,borough,zip,page_url,retrieved,note
+7,7th Precinct,19 1/2 Pitt Street,Manhattan,10002,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/7th-precinct.page,2026-12-20,
+13,13th Precinct,230 East 21st Street,Manhattan,10010-7460,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/13th-precinct.page,2026-12-20,
+22,Central Park Precinct,86th and Transverse Rd,Manhattan,10024,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/central-park-precinct.page,2026-12-20,number not shown on page; landing table has: 86th St & Transverse Road
+23,23rd Precinct,164 East 102 Street,Manhattan,10029-5721,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/23rd-precinct.page,2026-12-20,landing table has: 164 East 102nd Street
+33,33rd Precinct,2207 Amsterdam Ave.,Manhattan,10032-2512,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/33rd-precinct.page,2026-12-20,landing table has: 2207 Amsterdam Avenue
+49,49th Precinct,2121 Eastchester Road,Bronx,10461-2251,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/49th-precinct.page,2026-12-20,
+66,66th Precinct,5822 16th Avenue,Brooklyn,11204-2111,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/66th-precinct.page,2026-12-20,
+81,81st Precinct,30 Ralph Avenue,Brooklyn,11221-3607,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/81st-precinct.page,2026-12-20,
+84,84th Precinct,301 Gold Street,Brooklyn,11201-3003,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/84th-precinct.page,2026-12-20,
+90,90th Precinct,211 Union Avenue,Brooklyn,11211-7417,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/90th-precinct.page,2026-12-20,
+100,100th Precinct,"92-24 Rockaway Beach Blvd.,",Queens,11693-1527,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/100th-precinct.page,2026-12-20,trailing comma is on the page; landing table has: 92-24 Rockaway Beach Boulevard
+116,116th Precinct,"244-04 North Conduit Avenue,",Queens,11422,https://www.nyc.gov/site/nypd/bureaus/patrol/precincts/116th-precinct.page,2026-12-20,trailing comma is on the page

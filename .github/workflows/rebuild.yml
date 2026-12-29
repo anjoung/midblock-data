@@ -1,0 +1,91 @@
+# Rebuild: fetches every source from its publisher and runs the whole build and its checks. Started by hand:
+# Actions > Rebuild > Run workflow. Nothing it builds is committed or published. The logs, the summary tables and the
+# open copies of the built files are kept for 30 days as files to download from the run's page.
+# The NYCHA files saved by hand (1data/hand/nycha_hand_saved.csv) are not here, so 10_nycha_maps.R is skipped.
+name: Rebuild
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+# One run at a time. A second waits; a third replaces the one that waits.
+concurrency:
+  group: rebuild
+  cancel-in-progress: false
+
+jobs:
+  build:
+    # Not 24.04: its GDAL (3.8) writes some outlines as another geometry type.
+    runs-on: ubuntu-26.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: System libraries
+        run: |
+          sudo apt-get update
+          xargs -a .github/scripts/system_libraries.txt sudo apt-get install -y --no-install-recommends
+
+      - uses: r-lib/actions/setup-r@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2
+        with:
+          r-version: "4.5.2"
+          use-public-rspm: true
+
+      # Restored here and saved right after the install, so that a failed data build does not lose the packages.
+      - name: Installed R packages of an earlier run
+        id: r-packages
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ env.R_LIBS_USER }}
+          key: r-4.5.2-resolute-${{ hashFiles('.github/scripts/*') }}
+
+      - name: R packages
+        run: Rscript .github/scripts/install_packages.R
+
+      - name: Keep the R packages for the next run
+        if: steps.r-packages.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ env.R_LIBS_USER }}
+          key: ${{ steps.r-packages.outputs.cache-primary-key }}
+
+      - name: Build the data, the tables and the maps
+        run: Rscript 2scripts/00_run_all.R
+
+      - name: Warn if the federal street rule is missing
+        run: |
+          if grep -q "WITHOUT the federal street rule" 3logs/00_run_all.log; then
+            echo "::warning::built without the federal street rule: the New York State DOT server could not be reached"
+          fi
+
+      - name: What was built
+        if: always()
+        run: |
+          {
+            echo '### Build log'
+            echo '```'
+            cat 3logs/00_run_all.log 2>/dev/null || echo 'the build did not start'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the logs
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: logs
+          path: 3logs/
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Keep the tables and the open copies of the built files
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: tables-and-open-files
+          path: |
+            4analysis/Tables/
+            4analysis/open/
+          if-no-files-found: error
+          retention-days: 30
